@@ -30,5 +30,3 @@ This project models and solves the problem of maximizing the expected revenue fr
     ```sh
     python main.py
     ```
-
-## Example Output
